@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37020221/README.md)
-# Peptide-Clinic
-MedMan Peptide Clinic
 # MedMan Peptide Clinic Website
 
 A simple, modern, single-file responsive website with your actual pricing structure and product list, ready for QuickBooks Buy Now buttons.
